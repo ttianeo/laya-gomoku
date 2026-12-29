@@ -4,7 +4,7 @@
 
 **A 15×15 Gomoku desktop app powered by the [laya](https://pypi.org/project/laya/) System 1 decision model and fast pattern heuristics.**
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![laya >=0.3.5](https://img.shields.io/badge/laya-%3E%3D0.3.5-0F766E.svg)](https://pypi.org/project/laya/)
 [![Model: laya-multilingual](https://img.shields.io/badge/Hugging%20Face-laya--multilingual-FFD21E.svg?logo=huggingface&logoColor=black)](https://huggingface.co/convaiinnovations/laya-multilingual)
@@ -177,7 +177,7 @@ laya-gomoku/
 ├── pyproject.toml     # Project metadata and dependencies
 ├── uv.lock            # Locked dependency versions for uv
 ├── .python-version    # Pinned Python version (3.12)
-├── LICENSE            # MIT + NO CLAUDE License (MITNC-1.0)
+├── LICENSE            # MIT + No Capture License (MITNC-1.1)
 └── README.md          # Project documentation
 ```
 
@@ -195,8 +195,8 @@ Internally, [`gomoku.py`](gomoku.py) is organized into four self-contained secti
 
 ## License
 
-This project is released under the **MIT + NO CLAUDE License (`MITNC-1.0`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`).
+This project is released under the **MIT + No Capture License (`MITNC-1.1`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`).
 
-It is a **source-available** variant derived from the MIT License that grants MIT-style permissions to everyone **except** Anthropic, PBC, its affiliates, and covered systems/uses (including training, evaluation, crawling, and scraping), with an express reservation of text-and-data-mining rights. Because it excludes a specific organization, it is **not** an OSI-approved open-source license (OSD §5).
+It is a **source-available** variant derived from the MIT License that grants MIT-style permissions to everyone **except** Excluded Parties defined by conduct in the license (with rights automatically restored 30 days after ceasing excluded conduct), and expressly reserves text-and-data-mining rights. Because it excludes certain parties, it is **not** an OSI-approved open-source license (OSD §5).
 
 See the full text in [`LICENSE`](LICENSE). Reference specification: [`the-shop/mitnc`](https://github.com/the-shop/mitnc).
